@@ -1,0 +1,32 @@
+:root {
+  /* Palette — Matte Obsidian & Poster Crimson */
+  --bg-void: #080808;
+  --bg-surface: #101010;
+  --bg-elevated: #151515;
+  --accent-crimson: #c4161c;
+  --accent-crimson-bright: #e0232a;
+  /* Lighter red for small text — passes WCAG AA (≥4.5:1) on --bg-void */
+  --accent-text: #f04a4a;
+  --accent-oxblood: #46070a;
+  --accent-oxblood-deep: #1e0204;
+  --ink-primary: #f3efe8;
+  --ink-secondary: #aaa6a0;
+  --ink-muted: #85817b;
+  --border-hairline: #222222;
+  --border-strong: #333333;
+  --border-red: rgba(224, 35, 42, 0.55);
+
+  /* Typography */
+  --font-display: 'Big Shoulders Display', 'Arial Narrow', Impact, sans-serif;
+  --font-script: 'Allura', 'Brush Script MT', cursive;
+  --font-sans: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Layout */
+  --pad-x: clamp(1.25rem, 4.2vw, 4.5rem);
+  --rule: 1px solid var(--border-hairline);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 200ms var(--ease-out);
+  --transition-med: 420ms var(--ease-out);
+}

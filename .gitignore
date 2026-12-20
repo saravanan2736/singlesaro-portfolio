@@ -1,0 +1,14 @@
+# dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# local tooling
+.claude/
+.vercel/
+.env*
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
